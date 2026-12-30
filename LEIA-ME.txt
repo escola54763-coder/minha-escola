@@ -1,0 +1,19 @@
+MINHA ESCOLA — PWA DE TESTE
+
+O QUE É
+Esta pasta contém uma pequena versão instalável (PWA) que funciona como uma porta de entrada para o sistema Minha Escola atual. Ela NÃO substitui nem altera o Google Apps Script V15.10 e NÃO copia os dados da planilha.
+
+IMPORTANTE
+- O botão ABRIR SISTEMA direciona para o endereço atual do Apps Script.
+- O usuário ainda poderá precisar estar conectado a uma conta Google no navegador.
+- O e-mail institucional continua sendo informado dentro do sistema, conforme o procedimento atual.
+- A instalação PWA exige publicação em um endereço HTTPS. Abrir o index.html diretamente do computador não permite instalar.
+
+PUBLICAÇÃO
+Publique o conteúdo desta pasta, mantendo a estrutura dos arquivos, em um serviço de hospedagem estática com HTTPS (por exemplo, GitHub Pages). Depois de publicado:
+- Computador (Chrome/Edge): abra o endereço publicado e use o ícone Instalar na barra de endereços ou o menu do navegador > Instalar página como app.
+- Android (Chrome): menu ⋮ > Instalar app (ou Adicionar à tela inicial, conforme a versão).
+- iPhone (Safari): Compartilhar > Adicionar à Tela de Início.
+
+TESTE ANTES DE DIVULGAR
+Primeiro teste com poucos usuários e confirme o acesso ao Apps Script em cada dispositivo. A PWA não remove as regras de autenticação do Google nem corrige conflitos entre contas Google no navegador.
